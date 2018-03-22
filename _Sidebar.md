@@ -1,0 +1,3 @@
+- [FAQ](https://github.com/brntbeer/automatic-lamp/wiki/FAQ)
+- [Learning about Open Source](https://opensource.guide)
+- [GitHub Guides](https://guides.github.com)
